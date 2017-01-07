@@ -2,6 +2,10 @@
 * [Log - click here to see my progress](log.md)
 * [FAQ, etc.](https://github.com/janzeteachesit/100-days-of-writing/wiki) 
 
+## Projects and Ideas
+* [the 100-Day Project](https://thegreatdiscontent.com/100days)
+* [100-Day Writing Challenge!](https://qwiklit.com/)
+
 <!-- 
 
 ## Helpful Articles
