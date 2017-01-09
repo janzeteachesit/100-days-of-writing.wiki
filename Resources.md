@@ -10,6 +10,10 @@
 * [How to write Medium stories people will actually read](https://medium.freecodecamp.com/how-to-write-medium-stories-people-will-actually-read-92e58a27c8d8)
 * [A style guide for writing on Medium](https://medium.freecodecamp.com/a-style-guide-for-writing-on-medium-fcbad27492ea)
 
+## Tools
+* [Grammarly](https://app.grammarly.com/)
+* [GitHub Markdown Cheatsheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
+
 <!-- 
 
 ## Other resources
